@@ -108,3 +108,19 @@ details p { margin-top:.8rem }
   .blocks { margin-top:.55rem }
   .blocks li { padding-block:.32rem }
 }
+
+.checks { margin-top:2rem; background:var(--soft); padding:clamp(1rem,3vw,2rem) }
+.checks ol { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 3rem; padding:0; margin:1.4rem 0 0; list-style:none }
+.checks li { border-top:1px solid var(--line); padding-top:1rem }
+.checks b { display:block; color:var(--green); margin-bottom:.4rem }
+.quality { margin-top:2rem; padding-top:1.4rem; border-top:1px solid var(--line); max-width:none }
+@media(max-width:700px) {
+  .checks ol { grid-template-columns:1fr; gap:1rem }
+}
+@media(max-width:360px) {
+  header.wrap { padding-block:.8rem }
+  .hero { padding-top:1rem; row-gap:.75rem }
+  .hero .label { margin-bottom:.5rem }
+  .hero .lead { margin-top:.65rem; font-size:1rem }
+  .blocks li { padding-block:.24rem; padding-left:1.7rem }
+}
