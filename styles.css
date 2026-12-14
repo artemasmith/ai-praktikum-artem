@@ -124,3 +124,11 @@ details p { margin-top:.8rem }
   .hero .lead { margin-top:.65rem; font-size:1rem }
   .blocks li { padding-block:.24rem; padding-left:1.7rem }
 }
+
+.figures { margin-top:2rem; padding:clamp(1.1rem,3vw,2.25rem); color:white; background:var(--forest) }
+.measurements { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem 5%; margin:1.7rem 0 }
+.measurements h4 { font-size:1rem; margin:0 0 .7rem; line-height:1.35 }
+.measurements .number { font-size:clamp(1.6rem,2.4vw,2.1rem); color:var(--lime); font-weight:750; letter-spacing:-.03em; line-height:1.12; text-wrap:balance }
+.measurements article { border-top:1px solid #649181; padding-top:1.2rem }
+.figures .source { max-width:none; color:#d1e4dc; font-size:.9rem; border-top:1px solid #649181; padding-top:1rem }
+@media(max-width:800px) { .measurements { grid-template-columns:1fr; gap:1.3rem } }
